@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: litdata
-  version: 0.2.76
+  version: "0.2.77"
   python_min: '3.10'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/litdata-${{ version }}.tar.gz
-  sha256: 10b38e23421528ea69064836dacfe8e7ec93992d0aff392fdba716847e3a5012
+  sha256: 1cd63f342554cba3cdeb409cf0af1c66cdbc981415ec40bfe0d869f2cc223003
 
 build:
   number: 0
